@@ -111,7 +111,7 @@ def main():
     out_of_funds = False
     if left and bal is not None and bal < cost:
         print(f"Not enough balance for the remaining takes ({usd(cost)} needed, {usd(bal)} left). "
-              f"Top up from US$2 at {TOP_UP_URL} or with USDC (x402, {X402_DOCS}) and re-run; "
+              f"Top up from US$5 at {TOP_UP_URL} or with USDC (x402, {X402_DOCS}) and re-run; "
               "finished takes are kept.", flush=True)
         if not flying:
             return
@@ -200,7 +200,7 @@ def main():
             elif code == 402:
                 out_of_funds = True
                 print(f"Balance ran out ({usd(r.get('balanceCents', 0))} left, this take costs "
-                      f"{usd(r.get('costCents', 0))}). Top up from US$2 at {TOP_UP_URL} or with USDC (x402, {X402_DOCS}) "
+                      f"{usd(r.get('costCents', 0))}). Top up from US$5 at {TOP_UP_URL} or with USDC (x402, {X402_DOCS}) "
                       "and re-run; "
                       "nothing already rendered or in flight is charged again.", flush=True)
                 break

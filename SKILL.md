@@ -163,7 +163,7 @@ yourself before showing it. Then show the user each frame and offer:
 - approve
 - try again (same idea, new try: bump `frame.take`)
 - a correction in their words (`frame.note`, e.g. "the label should face the camera"), new try
-- another image model (`gpt-image-2` default, `nano-banana-2.1`, `gpt-image-2.5`)
+- another image model (`gpt-image-2` default, `nano-banana-3`, `gpt-image-2.6`)
 - their own image (save it as `frames/<id>_t<n>.png`)
 
 Each try costs one image. On approval run `python scripts/gen_frames.py <ad> --approve <id>`.
@@ -192,7 +192,7 @@ voices, a line H3 may have dropped).
 - `gen_clips.py --quote` prints what is done, in flight (already paid) and left, with the cost and
   the current balance. After a stopped run, quote again: a resume only charges for what is left.
 - On a low balance or HTTP 402 the scripts stop with a top-up link. Tell the user what it costs,
-  what is left, that they can top up from US$2 at https://okaypic.com/billing (card or WeChat
+  what is left, that they can top up from US$5 at https://okaypic.com/billing (card or WeChat
   Pay) or with USDC (below), and that re-running continues where it stopped.
 
 ### Paying with USDC (x402, no account)

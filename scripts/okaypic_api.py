@@ -60,7 +60,7 @@ class TopUpNeeded(SystemExit):
         msg = "Your okaypic balance is too low for this"
         if cost_cents is not None and balance_cents is not None:
             msg += f" ({usd(cost_cents)} needed, {usd(balance_cents)} left)"
-        super().__init__(msg + f". Top up from US$2 at {TOP_UP_URL} (card or WeChat Pay), or pay with USDC "
+        super().__init__(msg + f". Top up from US$5 at {TOP_UP_URL} (card or WeChat Pay), or pay with USDC "
                          f"from an agent wallet (x402: POST /api/agent/topup?amount=5, see {X402_DOCS}), then "
                          "re-run: finished work is kept and never charged again.")
 

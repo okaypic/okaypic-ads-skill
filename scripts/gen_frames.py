@@ -10,7 +10,7 @@ A shot's "frame" is {"prompt": ..., "take": 1, "model": "gpt-image-2", "note": .
 the same order the clip uses. To iterate, change the frame and run again for that shot:
   - another seed of the same idea:  bump "take"
   - a correction ("the screen should face her"):  set "note" (appended to the prompt) and bump "take"
-  - another model:  "model": "gpt-image-2" (default) | "nano-banana-2.1" | "gpt-image-2.5"
+  - another model:  "model": "gpt-image-2" (default) | "nano-banana-3" | "gpt-image-2.6"
   - the user's own image:  copy it to frames/<id>_t<n>.png and approve that try
 Every try is kept (frames/<id>_t<take>.png) and costs one image (about US$0.03).
 
@@ -109,7 +109,7 @@ def main():
         prompt = " ".join(x for x in (spec.get("style", ""), f["prompt"], f.get("note", ""), rules(brief)) if x)
         body = {"model": f.get("model", "gpt-image-2"), "prompt": prompt, "ratio": spec.get("ratio", "9:16"),
                 "images": [data_uri(ref_path(ad, r)) for r in s.get("refs", [])]}
-        if body["model"] == "gpt-image-2.5":
+        if body["model"] in ("nano-banana-3", "gpt-image-2.6", "gpt-image-2.5"):
             body["resolution"] = "2k"
         jobs[s["id"]] = (submit_image(body, f"{pid}-frame-{s['id']}-{take}"), out)
         print(f"submitted {s['id']} try {take} ({body['model']})", flush=True)

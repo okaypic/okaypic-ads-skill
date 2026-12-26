@@ -40,7 +40,7 @@ Then in Claude Code: *"make a 30-second ad for my product"* and attach or point 
 
 Requirements: Python 3.9+, `ffmpeg` + `ffprobe` on PATH, an okaypic API key
 (`OKAYPIC_API_KEY` in the environment or a `.env` file). Get a key at
-https://okaypic.com/api-docs . New accounts get a small free credit; top up from US$2.
+https://okaypic.com/api-docs . New accounts get a small free credit; top up from US$5 by card.
 
 No account? An agent with a USDC wallet (x402: Base, Solana, Polygon, Arbitrum, Avalanche or
 Monad) can buy credit itself with `POST https://api.okaypic.com/api/agent/topup?amount=5` and save

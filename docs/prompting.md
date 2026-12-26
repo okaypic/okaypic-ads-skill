@@ -20,7 +20,7 @@ user's images, never from habit: a rule that fixed one product must not be copie
   things ("no text") tends to summon them.
 - Generated screens and labels are approximate. Real ones go in as stills in the cut.
 - Image models: `gpt-image-2` is the default and follows orientation notes well; try
-  `nano-banana-2.1` or `gpt-image-2.5` when a frame keeps missing.
+  `nano-banana-3` or `gpt-image-2.6` when a frame keeps missing.
 
 ## Clips (MiniMax H3)
 
